@@ -4,8 +4,8 @@ Senior Frontend Engineer & Engineering Lead with 5+ years of experience architec
 • 🔭 Currently building Searchy (a RAG-powered AI search & workspace platform) and interactive frontend architectures
 • 🏗️ Experienced in leading Design System migrations, Generative BI streaming dashboards, and rich-text collaborative workflows
 • ⚡ Focused on React, TypeScript, Next.js, Tailwind CSS, performance optimization, and clean client-side state architecture
-• 🌐 Portfolio: subhajitportfolio.vercel.app
-• 💼 LinkedIn: Connect with me on LinkedIn
+• 🌐 Portfolio: https://portfolio-five-gamma-28r748q83q.vercel.app/
+• 💼 LinkedIn: Connect with me on LinkedIn(https://www.linkedin.com/in/subhajitsarkar911/)
 
 🛠️ Core Tech Stack
 
